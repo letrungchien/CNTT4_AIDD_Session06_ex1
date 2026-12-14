@@ -35,3 +35,6 @@ Những điều code hiện có đã thể hiện rõ (lưu ngày dạng `2026-1
 
 11. **Không chép tên, ảnh hay dữ liệu giả trong mockup vào app.** Mockup chỉ dùng để tham khảo bố cục và kiểu dáng. Mọi nội dung hiển thị phải lấy từ API.
     Kiểm: lịch "Ôn tập sprint" (11/12/2026) không có trong app nếu chưa ai tạo nó, và không có ảnh nào lấy từ `docs/design`.
+
+12. **Ô nhập ngày nhập sai thì báo lỗi tiếng Việt ngay dưới ô**, không âm thầm giữ ngày cũ. Bổ sung sau lượt B: màn "Phòng họp" nhập `32/13/2026` mà không có thông báo nào.
+    Kiểm: ở "Phòng họp" và "Đặt phòng", gõ `32/13/2026` thì thấy "Ngày phải có dạng ngày/tháng/năm, ví dụ 14/12/2026" dưới ô; gõ lại ngày đúng thì dòng lỗi biến mất.
